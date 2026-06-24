@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  python:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: python-dev
+    volumes:
+      - .:/app
+    command: python --version
+    environment:
+      - PYTHONUNBUFFERED=1
